@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Length zero is outside the positive domain, length one is excluded by the strict bound, and length two fails the oddness test.",
+      "clause": "odd-length-infinitude",
+      "conclusion": "Infinitude of lengths meeting both the arithmetic restrictions and the specified divisibility condition is exactly the affirmative answer sought.",
+      "definitions": "The set comprises natural numbers and reads Odd in the ordinary natural-number sense. The inequality makes the lower cutoff explicit.",
+      "dependencies": "Mathlib provides Set.Infinite and Odd. The qualified set is stated directly, without a mathematical hypothesis about the even-length result.",
+      "hypotheses": "Each candidate is a natural number strictly greater than one and must be odd. Together these express the source phrase odd positive integers greater than one.",
+      "nonvacuity": "The paper gives three and nineteen among the eligible lengths that satisfy the middle divisibility predicate, so the question concerns infinitude beyond the known examples.",
+      "quantifiers": "Set.Infinite applies to the set of lengths satisfying every condition, so the affirmative statement requires infinitely many distinct lengths.",
+      "scope_and_credit": "Mandal and Mohan ask this in Remark One dot Thirteen for the individual sums, following their result for even lengths on the same page.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first term is the cube of the Fibonacci value at index two. The last term has index three times the length minus one, and the closed interval includes it.",
+      "clause": "cube-sum-divisibility",
+      "conclusion": "The length divides the whole sum of the cubes, with the length on the left of the divisibility relation. At positive length this is equivalent to integrality of the arithmetic mean.",
+      "definitions": "The progression starts at Fibonacci index two and advances by three. Each value is cubed before it is added to the sum.",
+      "dependencies": "The target uses the finite sum over a closed natural interval and ordinary natural powers and divisibility from Mathlib. Theorem One dot Twelve treats the even lengths.",
+      "hypotheses": "The divisibility condition is tested for each odd length greater than one. Since every summation index is positive, natural subtraction computes the exact source index.",
+      "nonvacuity": "The source gives lengths three and nineteen for this sum. At length three, the cubed Fibonacci values at indices two, five and eight sum to nine thousand three hundred eighty-seven, a multiple of three.",
+      "quantifiers": "For each candidate length the finite sum ranges over each natural index from one to that length inclusive. Infinitude quantifies over the lengths.",
+      "scope_and_credit": "Mandal and Mohan list the middle sum separately in Theorem One dot Twelve and give it its own odd examples in Remark One dot Thirteen. The two other residue classes have their own cube sums.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The index zero is included in the sequence definition. At the first summation index the target evaluates the Fibonacci value at index two, which is one.",
+      "clause": "fibonacci-definition",
+      "conclusion": "These initial values and recurrence determine the unique sequence used in each summand. Nat.fib therefore gives the Fibonacci term required by the source.",
+      "definitions": "Mathlib Nat.fib takes the values zero and one at indices zero and one, with each following value the sum of the two preceding values, as on page one.",
+      "dependencies": "The normalization is supplied by Mathlib Nat.fib. The proof obligation is stated directly using this existing sequence and the paper needs no additional recurrence parameters.",
+      "hypotheses": "The Fibonacci definition holds on all natural indices. In the target the summation indices start at one, so each Fibonacci index used is at least two.",
+      "nonvacuity": "The initial values determine the entire recurrence, including the first term occurring in the sum. The witnesses from the remark use the same sequence.",
+      "quantifiers": "The recurrence applies at every nonnegative integer index. The Lean function has the equivalent index domain of natural numbers.",
+      "scope_and_credit": "Page one of Mandal and Mohan gives the standard Fibonacci normalization used throughout their paper, including in their question about the middle cube sum.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "27181c52e848677969f2b62e9a7e35d77624596aa0b9ee5ad501ce98e9ed2eba",
+  "repository": "lean4human/L4H-20261211-223936-ECF0-OddLengthsForFibonacciCubesAtIndicesTwoModuloThree",
+  "reviewer_operation": "site-review-MMxSowx-iOiXEjF3Bnd7k0M28Gok8NhGI7WnxykEH-Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page one supplies the initial values and recurrence, while page seven specifies the positive-natural convention. Page four gives the three sums separately in Theorem One dot Twelve and lists separate odd examples in Remark One dot Thirteen before asking whether there are infinitely many. The frozen text and Lean retain the full middle-sum obligation, including the strict lower bound, parity, both summation limits, the Fibonacci index shift, the cube on each term, divisibility by the length, and infinitude of qualifying lengths.",
+  "source_digest": "a43b205ea8b800cd7f65d86338bdf380e28ada3b6872f01f12f5f851a476f635",
+  "target_id": "proposition"
+}
