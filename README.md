@@ -1,3 +1,22 @@
+# Integral averages at odd lengths for cubes of Fibonacci numbers indexed by two modulo three
+
+## Original statement
+
+Are there infinitely many odd positive integers $n > 1$ such that
+$$
+n \mid \sum_{i=1}^{n} F_{3i-1}^{3}?
+$$
+
+## Source or original work
+
+Sagar Mandal and Mohan. Integral Means of Fibonacci Numbers: Divisibility, Density, and Arithmetic Structure. arXiv preprint, first version, November 2026. Section One, page four, Remark One dot Thirteen, the question about the second sum of Theorem One dot Twelve.
+
+## Definitions and assumptions
+
+The Fibonacci sequence is defined by $F_0=0$, $F_1=1$, and $F_{m+2}=F_{m+1}+F_m$ for every integer $m\ge 0$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
