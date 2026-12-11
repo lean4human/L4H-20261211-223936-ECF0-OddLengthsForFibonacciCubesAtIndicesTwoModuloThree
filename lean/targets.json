@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-223936-ECF0-OddLengthsForFibonacciCubesAtIndicesTwoModuloThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many odd positive integers $n > 1$ such that\n$$\nn \\mid \\sum_{i=1}^{n} F_{3i-1}^{3}?\n$$",
+          "title": "Integral averages at odd lengths for cubes of Fibonacci numbers indexed by two modulo three",
+          "value": "Determine whether integral averages of the cubes of Fibonacci numbers whose indices are two modulo three occur at infinitely many odd lengths."
+        },
+        "zh": {
+          "statement": "是否有无穷多个满足下列整除条件的奇数正整数 $n > 1$？\n$$\nn \\mid \\sum_{i=1}^{n} F_{3i-1}^{3}.\n$$",
+          "title": "下标除以三余二的斐波那契数立方能否在无穷多个奇数长度上取整数平均值",
+          "value": "判定下标除以三余二的斐波那契数的立方，是否在无穷多个奇数长度上具有整数算术平均值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sagar Mandal",
+          "Mohan"
+        ],
+        "locator": "Section One, page four, Remark One dot Thirteen, the question about the second sum of Theorem One dot Twelve",
+        "path": "README.md",
+        "prior_credit": "Mandal and Mohan asked whether the odd lengths are infinite in number and gave three and nineteen as examples for the second sum. Their preceding theorem gives infinitely many even lengths for this sum.",
+        "revision": "1916a8b0fe08199a56bebed00655bb9460273a83",
+        "sha256": "a43b205ea8b800cd7f65d86338bdf380e28ada3b6872f01f12f5f851a476f635"
+      },
+      "state": "preparing",
+      "target_digest": "84d3462b7c55e54060be86bc90628a85fa8ff21b27eb72920848827505cfe829"
+    }
+  }
 }
