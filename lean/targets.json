@@ -24,6 +24,30 @@
           "value": "判定下标除以三余二的斐波那契数的立方，是否在无穷多个奇数长度上具有整数算术平均值。"
         }
       },
+      "review": {
+        "boundary_cases": "The strict lower bound excludes lengths zero and one. The first eligible length is three. The first summand uses Fibonacci index two, and the final summand uses three times the length minus one.",
+        "correspondence": {
+          "conclusion": "The Lean proposition asserts that the set of these lengths that divide the specified sum is infinite. This is the affirmative proposition for the source question.",
+          "correspondence": "For each summation index, Lean subtracts one from three times the index and cubes that Fibonacci term before adding it. The interval contains both endpoints, and natural divisibility puts the length on the left and the sum on the right.",
+          "definitions": "The paper starts the Fibonacci sequence with zero and one and uses the ordinary recurrence at each nonnegative index. Mathlib provides that sequence as Nat.fib, and the finite sum uses the closed natural interval from one through the chosen length.",
+          "hypotheses": "The length must be an odd positive integer strictly greater than one. In the Lean natural-number domain the strict lower bound already entails positivity, and Odd gives the parity requirement.",
+          "reviewer": "site-review-MMxSowx-iOiXEjF3Bnd7k0M28Gok8NhGI7WnxykEH-Y",
+          "scope": "The target covers the middle sum of the three individual questions in the remark. The paper establishes the even-length case for this sum in Theorem One dot Twelve and supplies two examples for the open odd-length case.",
+          "source_statement": "In Remark One dot Thirteen on page four, Mandal and Mohan give the lengths three and nineteen for the second sum from Theorem One dot Twelve, then ask whether there are infinitely many of the odd lengths for the individual sums."
+        },
+        "dependencies": "The target imports Mathlib for natural-number parity and divisibility, finite closed intervals and sums, Nat.fib, and set infinitude. The preceding even-length theorem provides the paper context.",
+        "domains": "The length, summation index, Fibonacci values, cubes and sum are naturals. The source starts the sequence at index zero and sums only over positive indices.",
+        "evidence": {
+          "audit_sha256": "8a7161d46e82664029f398fa396d1cda5b6087aa0754d7ebe73909b654482142",
+          "owner_pull_request": 1,
+          "proposal_sha256": "27181c52e848677969f2b62e9a7e35d77624596aa0b9ee5ad501ce98e9ed2eba"
+        },
+        "nonvacuity": "The source gives lengths three and nineteen as witnesses of the predicate. The formal obligation asks whether there are infinitely many distinct witnesses.",
+        "preparer": "site-publication-1916a8b0fe08199a56bebed00655bb9460273a83",
+        "reviewer": "site-review-MMxSowx-iOiXEjF3Bnd7k0M28Gok8NhGI7WnxykEH-Y",
+        "source_sha256": "a43b205ea8b800cd7f65d86338bdf380e28ada3b6872f01f12f5f851a476f635",
+        "target_digest": "84d3462b7c55e54060be86bc90628a85fa8ff21b27eb72920848827505cfe829"
+      },
       "source": {
         "authors": [
           "Sagar Mandal",
@@ -35,7 +59,7 @@
         "revision": "1916a8b0fe08199a56bebed00655bb9460273a83",
         "sha256": "a43b205ea8b800cd7f65d86338bdf380e28ada3b6872f01f12f5f851a476f635"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "84d3462b7c55e54060be86bc90628a85fa8ff21b27eb72920848827505cfe829"
     }
   }
